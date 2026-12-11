@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1f1d2b;
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    margin: 40px 160px;
+    
+    display: grid;
+    grid-template-areas:
+        "nav header"
+        "nav main";
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: 140px 1fr;
+    gap: 16px;
+    row-gap: 20px;
+    min-height: 100vh;
+    max-width: 1440px;
+    margin-top: 65px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-evenly;
+
+    grid-area: header;
+    text-align: center;
+    width: 1280px;
+    padding-right: 120px;
+}
+
+.header__title {
+    font-size: 34px;
+    margin: auto 0;
+}
+
+.header_search {
+    font-size: 16px;
+    margin: auto;
+    padding-left: 42px;
+}
+
+.header_search::placeholder {
+    text-align: left;
+}
+
+.search {
+    border-radius: 8px;
+    background-color: #2D303E;
+    border-style: none;
+    text-align: end;
+    padding: 14px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.sidebar {
+    grid-area: nav;
+    display: flex;  
+    flex-direction: column;
+    gap: 36vh;
+    align-items: center;
+}
+ 
+.sidebar__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    margin: 40px;
+}
+
+.main {
+    grid-area: main;
+    width: 100%;
+}
+
+.main__ul {
+    display: flex;
+    gap: 32px;
+} 
+
+.main__sub-links {
+    margin: 24px 0;
+}
+
+.content {
+    margin: 16px 0;
+}
+
+.content_list {
+    display: grid;
+    grid-template-columns: 250px 250px 250px;
+    grid-template-rows: 320px 320px 320px;
+    gap: 64px;
+    margin: 32px 0;
+    /* justify-items: center; */
+
+}
+
+.content__subtitle {
+    margin: 24px 0;
+}
+
+.item {
+    width: 250px;
+    height: 320px;
+    background-color: #0d091a;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.item_image {
+    width: 100px;
+    height: 100px;
+}
